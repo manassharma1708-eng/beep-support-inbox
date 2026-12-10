@@ -1,0 +1,28 @@
+message,expected
+bhai mera payment hua tha lekin app me abhi bhi locked dikh raha hai,course_access
+Sir 249 kat gaye but order confirm nahi hua,payment_failed
+mujhe paise wapas chahiye course accha nahi laga,refund_request
+refund kab tak aayega,refund_request
+cert kab tak aayega mera test clear ho gaya,certificate_not_received
+my name is wrong on the certificate please correct,certificate_not_received
+password reset link nahi mil raha,login_issue
+can't sign in to the app,login_issue
+kya aap job dilaoge course ke baad,job_guarantee_question
+will i get hired after this course,job_guarantee_question
+kitne ka hai ye course,price_question
+kya 50% off hai abhi koi offer,price_question
+please dont send me any more messages,stop_messages
+band karo ye messages,stop_messages
+STOP sending these,stop_messages
+Aapka course stop ho gaya hai app me,course_access
+refund ke baad bhi paise nahi aaye aur payment failed dikha raha tha,payment_failed
+Mera course start nahi ho raha,course_access
+video play nahi ho rahi lesson 2 ki,course_access
+unsubscribe karo mujhe aur refund bhi do,stop_messages
+data analytics pro ka rate batao,price_question
+mera account login nahi ho raha number se,login_issue
+"paid twice by mistake, please return one payment",refund_request
+"exam pass ho gaya, 2 din ho gaye, certificate nahi mila",certificate_not_received
+guarantee hai kya ki naukri lagegi,job_guarantee_question
+how much for the python course,price_question
+card se paise kate but transaction failed bol raha hai,payment_failed
